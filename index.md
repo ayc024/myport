@@ -10,4 +10,4 @@ printf("Welcome to my website!");
 ```
 [My favorite song right now](https://open.spotify.com/track/0e4u0sFRGxHL4U2iFBrUvZ?si=b7332541e22b4c39)
 
-[Potato](https://i.pinimg.com/736x/af/6c/fa/af6cfa2c9498248cfabcdefafee9f7d8.jpg)
+![Potato](https://i.pinimg.com/736x/af/6c/fa/af6cfa2c9498248cfabcdefafee9f7d8.jpg)
