@@ -4,5 +4,7 @@
 * How does it look?
 
 ---
+```
 # code block
 printf("Welcome to my website!");
+```
