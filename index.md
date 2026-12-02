@@ -16,7 +16,7 @@ printf("Welcome to my website!");
 ---
 <button id="toggle-btn">Show Image</button>
 <br><br>
-<img id="secret-img" src="[your-image.png](https://i.pinimg.com/736x/78/20/fb/7820fb6580460f783c0637ad2eb3c6eb.jpg)" alt="Potato Studying" style="display: none; width: 300px;">
+<img id="secret-img" src="https://i.pinimg.com/736x/78/20/fb/7820fb6580460f783c0637ad2eb3c6eb.jpg" alt="Potato Studying" style="display: none; width: 300px;">
 
 <script>
   const btn = document.getElementById("toggle-btn");
